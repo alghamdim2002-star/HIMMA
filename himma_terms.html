@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html id="html-root" lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>همّة | Terms & Conditions — الشروط والأحكام</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;900&family=Inter:wght@300;400;600;700;900&display=swap');
+
+  :root {
+    --primary: #99CE4D;
+    --primary-dark: #7fb336;
+    --primary-light: #b8e06a;
+    --teal: #46988E;
+    --bg: #1A1E17;
+    --bg2: #141814;
+    --bg3: #1E2520;
+    --text: #F2F7EC;
+    --muted: #7A8F72;
+    --card-bg: rgba(28, 35, 22, 0.9);
+    --border: rgba(153, 206, 77, 0.15);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Cairo', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    direction: rtl;
+    overflow-x: hidden;
+    line-height: 1.8;
+    transition: direction 0.2s;
+  }
+
+  body.en {
+    font-family: 'Inter', sans-serif;
+    direction: ltr;
+  }
+
+  /* CONTENT VISIBILITY */
+  .ar-text { display: block; }
+  .en-text { display: none; }
+  body.en .ar-text { display: none; }
+  body.en .en-text { display: block; }
+
+  /* INLINE SPANS */
+  span.ar-text { display: inline; }
+  span.en-text { display: none; }
+  body.en span.ar-text { display: none; }
+  body.en span.en-text { display: inline; }
+
+  /* NAVBAR */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 14px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(20,24,20,0.92);
+    backdrop-filter: blur(24px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--primary);
+    text-decoration: none;
+    letter-spacing: -0.5px;
+  }
+
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .nav-back {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s;
+  }
+  .nav-back:hover { color: var(--primary); }
+
+  /* LANGUAGE TOGGLE */
+  .lang-toggle {
+    display: flex;
+    background: rgba(153,206,77,0.08);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    padding: 4px;
+    gap: 2px;
+  }
+
+  .lang-btn {
+    padding: 6px 16px;
+    border-radius: 100px;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.2s;
+    letter-spacing: 0.5px;
+  }
+
+  .lang-btn.active {
+    background: var(--primary);
+    color: #141814;
+  }
+
+  .lang-btn:not(.active):hover {
+    color: var(--text);
+  }
+
+  /* HERO */
+  .hero {
+    padding: 140px 48px 80px;
+    text-align: center;
+    background: linear-gradient(135deg, rgba(153,206,77,0.06) 0%, rgba(70,152,142,0.04) 100%);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section-label {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .hero h1 {
+    font-family: 'Tajawal', sans-serif;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 900;
+    margin-bottom: 16px;
+    line-height: 1.2;
+  }
+
+  body.en .hero h1 {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .hero p {
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 560px;
+    margin: 0 auto 28px;
+  }
+
+  .update-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(153,206,77,0.08);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    padding: 8px 20px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .update-badge span { color: var(--primary); font-weight: 700; }
+
+  /* TOC */
+  .toc-wrap {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 60px 48px 0;
+  }
+
+  .toc {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 32px 36px;
+  }
+
+  .toc-title {
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .toc-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    list-style: none;
+  }
+
+  .toc-list a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s;
+  }
+
+  .toc-list a:hover { color: var(--primary); }
+
+  .toc-list .num {
+    background: rgba(153,206,77,0.1);
+    color: var(--primary);
+    border-radius: 8px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+
+  /* CONTENT */
+  .content {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 60px 48px 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .section-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 40px;
+    scroll-margin-top: 100px;
+    transition: border-color 0.3s;
+  }
+
+  .section-card:hover {
+    border-color: rgba(153,206,77,0.3);
+  }
+
+  .sec-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .sec-num {
+    background: rgba(153,206,77,0.1);
+    border: 1px solid rgba(153,206,77,0.2);
+    color: var(--primary);
+    border-radius: 12px;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 900;
+    flex-shrink: 0;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .sec-header h2 {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+  }
+
+  body.en .sec-header h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+  }
+
+  .sec-icon {
+    margin-right: auto;
+    font-size: 28px;
+    opacity: 0.7;
+  }
+
+  body.en .sec-icon { margin-right: 0; margin-left: auto; }
+
+  .section-card p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+  }
+
+  .section-card p:last-child { margin-bottom: 0; }
+
+  .section-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 4px;
+  }
+
+  .section-card ul li {
+    display: flex;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .section-card ul li::before {
+    content: '◆';
+    color: var(--primary);
+    font-size: 8px;
+    margin-top: 8px;
+    flex-shrink: 0;
+  }
+
+  .highlight-box {
+    background: rgba(153,206,77,0.06);
+    border: 1px solid rgba(153,206,77,0.2);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-top: 16px;
+  }
+
+  .highlight-box p {
+    color: var(--text) !important;
+    font-weight: 600;
+    margin-bottom: 0 !important;
+  }
+
+  .teal-box {
+    background: rgba(70,152,142,0.06);
+    border: 1px solid rgba(70,152,142,0.2);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-top: 16px;
+  }
+
+  .teal-box p {
+    color: #7ecdc7 !important;
+    margin-bottom: 0 !important;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--bg2);
+    border-top: 1px solid var(--border);
+    padding: 40px 48px;
+    text-align: center;
+  }
+
+  .footer-logo {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--primary);
+    margin-bottom: 12px;
+  }
+
+  footer p { color: var(--muted); font-size: 14px; }
+  footer a { color: var(--primary); text-decoration: none; }
+
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: rgba(153,206,77,0.3); border-radius: 4px; }
+
+  @media (max-width: 768px) {
+    nav { padding: 14px 20px; }
+    .hero { padding: 120px 24px 60px; }
+    .toc-wrap { padding: 40px 20px 0; }
+    .toc-list { grid-template-columns: 1fr; }
+    .content { padding: 40px 20px 80px; }
+    .section-card { padding: 28px 20px; }
+    .sec-icon { display: none; }
+    footer { padding: 32px 24px; }
+    .lang-btn { padding: 5px 12px; }
+  }
+</style>
+</head>
+<body id="body-root">
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#" class="logo">همّة</a>
+  <div class="nav-right">
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btn-ar" onclick="setLang('ar')">عربي</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+    <a href="#" class="nav-back">
+      <span class="ar-text">← العودة للموقع</span>
+      <span class="en-text">← Back to site</span>
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="section-label">LEGAL</div>
+  <h1>
+    <span class="ar-text">الشروط والأحكام</span>
+    <span class="en-text">Terms & Conditions</span>
+  </h1>
+  <p>
+    <span class="ar-text">يُرجى قراءة هذه الشروط بعناية قبل استخدام خدمات همّة. باستخدامك لموقعنا أو التواصل معنا، فإنك توافق على هذه الشروط.</span>
+    <span class="en-text">Please read these terms carefully before using Himma's services. By using our website or contacting us, you agree to be bound by these terms.</span>
+  </p>
+  <div class="update-badge">
+    🗓 <span class="ar-text">آخر تحديث:</span><span class="en-text">Last updated:</span> &nbsp;<span>April 2026</span>
+  </div>
+</section>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc-wrap">
+  <div class="toc">
+    <div class="toc-title">
+      <span class="ar-text">المحتويات</span>
+      <span class="en-text">Contents</span>
+    </div>
+    <ul class="toc-list">
+      <li><a href="#s1"><span class="num">1</span> <span class="ar-text">تعريف الخدمة</span><span class="en-text">Service Definition</span></a></li>
+      <li><a href="#s2"><span class="num">2</span> <span class="ar-text">قبول الشروط</span><span class="en-text">Acceptance of Terms</span></a></li>
+      <li><a href="#s3"><span class="num">3</span> <span class="ar-text">طبيعة الخدمة والدور التنسيقي</span><span class="en-text">Nature of Service</span></a></li>
+      <li><a href="#s4"><span class="num">4</span> <span class="ar-text">العروض والأسعار</span><span class="en-text">Quotes & Pricing</span></a></li>
+      <li><a href="#s5"><span class="num">5</span> <span class="ar-text">الدفع والإلغاء</span><span class="en-text">Payment & Cancellation</span></a></li>
+      <li><a href="#s6"><span class="num">6</span> <span class="ar-text">مسؤوليات العميل</span><span class="en-text">Client Responsibilities</span></a></li>
+      <li><a href="#s7"><span class="num">7</span> <span class="ar-text">حدود المسؤولية</span><span class="en-text">Limitation of Liability</span></a></li>
+      <li><a href="#s8"><span class="num">8</span> <span class="ar-text">الخصوصية وحماية البيانات</span><span class="en-text">Privacy & Data</span></a></li>
+      <li><a href="#s9"><span class="num">9</span> <span class="ar-text">الملكية الفكرية</span><span class="en-text">Intellectual Property</span></a></li>
+      <li><a href="#s10"><span class="num">10</span> <span class="ar-text">التعديلات والإنهاء</span><span class="en-text">Modifications</span></a></li>
+      <li><a href="#s11"><span class="num">11</span> <span class="ar-text">القانون المطبّق</span><span class="en-text">Governing Law</span></a></li>
+      <li><a href="#s12"><span class="num">12</span> <span class="ar-text">التواصل معنا</span><span class="en-text">Contact Us</span></a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+  <!-- 1 -->
+  <div class="section-card" id="s1">
+    <div class="sec-header">
+      <div class="sec-num">1</div>
+      <h2><span class="ar-text">تعريف الخدمة</span><span class="en-text">Service Definition</span></h2>
+      <span class="sec-icon">🏋️</span>
+    </div>
+    <p class="ar-text">همّة هي منصة متخصصة في تجهيز الجيمات المنزلية والتجارية داخل المملكة العربية السعودية. تشمل خدماتنا:</p>
+    <p class="en-text">Himma is a platform specializing in equipping home and commercial gyms across Saudi Arabia. Our services include:</p>
+    <ul>
+      <li><span class="ar-text">الاستشارة وتحديد الاحتياجات بناءً على المساحة والهدف والميزانية</span><span class="en-text">Consultation and needs assessment based on space, goals, and budget</span></li>
+      <li><span class="ar-text">التواصل مع الموردين المعتمدين وإعداد عروض أسعار مفصّلة</span><span class="en-text">Coordination with approved suppliers and preparation of detailed price quotes</span></li>
+      <li><span class="ar-text">التنسيق الكامل لعملية توريد وتركيب المعدات والأجهزة</span><span class="en-text">Full coordination of equipment supply and installation</span></li>
+      <li><span class="ar-text">الإشراف على تسليم المشروع بصورة احترافية</span><span class="en-text">Supervision of professional project delivery</span></li>
+    </ul>
+  </div>
+
+  <!-- 2 -->
+  <div class="section-card" id="s2">
+    <div class="sec-header">
+      <div class="sec-num">2</div>
+      <h2><span class="ar-text">قبول الشروط</span><span class="en-text">Acceptance of Terms</span></h2>
+      <span class="sec-icon">✅</span>
+    </div>
+    <p class="ar-text">باستخدامك لموقع همّة، أو إرسال طلب استشارة، أو التواصل معنا عبر أي قناة، فإنك تُقرّ بأنك قرأت هذه الشروط وفهمتها ووافقت عليها بالكامل.</p>
+    <p class="en-text">By using the Himma website, submitting a consultation request, or contacting us through any channel, you acknowledge that you have read, understood, and agreed to these terms in full.</p>
+    <p class="ar-text">إذا كنت تستخدم الخدمة نيابةً عن شركة أو جهة، فأنت تؤكد أنك مخوّل للموافقة على هذه الشروط باسمها.</p>
+    <p class="en-text">If you are using the service on behalf of a company or organization, you confirm that you are authorized to accept these terms on its behalf.</p>
+    <div class="highlight-box">
+      <p>⚠️ <span class="ar-text">إذا كنت لا توافق على أي من هذه الشروط، يُرجى التوقف عن استخدام الموقع أو التواصل معنا.</span><span class="en-text">If you do not agree to any of these terms, please discontinue use of the website and refrain from contacting us.</span></p>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="section-card" id="s3">
+    <div class="sec-header">
+      <div class="sec-num">3</div>
+      <h2><span class="ar-text">طبيعة الخدمة والدور التنسيقي</span><span class="en-text">Nature of Service & Coordinating Role</span></h2>
+      <span class="sec-icon">🔗</span>
+    </div>
+    <p class="ar-text">تعمل همّة بدور تنسيقي واستشاري بين العميل والموردين. وعليه، يجب أن يكون العميل على دراية بما يلي:</p>
+    <p class="en-text">Himma operates as a coordinating and advisory intermediary between the client and suppliers. Clients should be aware of the following:</p>
+    <ul>
+      <li><span class="ar-text">همّة ليست المورد المباشر للمعدات، بل تتولى التنسيق مع موردين معتمدين</span><span class="en-text">Himma is not a direct equipment supplier — it coordinates with approved third-party suppliers</span></li>
+      <li><span class="ar-text">مواصفات المعدات وجودتها تخضع لما يُتفق عليه في عرض السعر المقدّم</span><span class="en-text">Equipment specifications and quality are subject to what is agreed upon in the provided quote</span></li>
+      <li><span class="ar-text">مدة التوريد والتركيب تعتمد على توفّر الموردين وجداول العمل</span><span class="en-text">Delivery and installation timelines depend on supplier availability and work schedules</span></li>
+      <li><span class="ar-text">التغييرات التي يطلبها العميل بعد تأكيد العرض قد تؤثر على السعر والجدول الزمني</span><span class="en-text">Changes requested by the client after quote confirmation may affect pricing and timelines</span></li>
+    </ul>
+  </div>
+
+  <!-- 4 -->
+  <div class="section-card" id="s4">
+    <div class="sec-header">
+      <div class="sec-num">4</div>
+      <h2><span class="ar-text">العروض والأسعار</span><span class="en-text">Quotes & Pricing</span></h2>
+      <span class="sec-icon">📋</span>
+    </div>
+    <p class="ar-text">الأسعار المعروضة على الموقع هي نطاقات تقريبية استرشادية فقط، ولا تُعدّ عرضاً ملزماً. العرض الرسمي والنهائي يُقدَّم بعد استلام تفاصيل المشروع والتواصل مع الموردين.</p>
+    <p class="en-text">Prices displayed on the website are approximate indicative ranges only and do not constitute a binding offer. The official final quote is provided after receiving project details and consulting with suppliers.</p>
+    <ul>
+      <li><span class="ar-text">صلاحية العرض المقدَّم محددة بمدة مذكورة فيه، وقد تتغير الأسعار بعد انتهائها</span><span class="en-text">Quotes are valid for the duration specified within them; prices may change after expiry</span></li>
+      <li><span class="ar-text">تشمل الأسعار التوريد والتركيب داخل نطاق الخدمة المتفق عليه</span><span class="en-text">Prices include supply and installation within the agreed scope of service</span></li>
+      <li><span class="ar-text">أي إضافات أو تعديلات خارج نطاق العرض تخضع لتسعير منفصل</span><span class="en-text">Any additions or modifications outside the quote scope are subject to separate pricing</span></li>
+      <li><span class="ar-text">الأسعار مقوّمة بالريال السعودي وتشمل ضريبة القيمة المضافة ما لم يُنص على خلاف ذلك</span><span class="en-text">Prices are in Saudi Riyals and include VAT unless otherwise stated</span></li>
+    </ul>
+    <div class="teal-box">
+      <p>💡 <span class="ar-text">يُرسَل العرض التفصيلي خلال ٤٨ ساعة من استلام تفاصيل مشروعك.</span><span class="en-text">A detailed quote is sent within 48 hours of receiving your project details.</span></p>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="section-card" id="s5">
+    <div class="sec-header">
+      <div class="sec-num">5</div>
+      <h2><span class="ar-text">الدفع والإلغاء</span><span class="en-text">Payment & Cancellation</span></h2>
+      <span class="sec-icon">💳</span>
+    </div>
+    <p class="ar-text">تُحدَّد شروط الدفع في عرض السعر الرسمي المقدَّم لكل مشروع. بشكل عام:</p>
+    <p class="en-text">Payment terms are determined in the official quote provided for each project. Generally:</p>
+    <ul>
+      <li><span class="ar-text">يُطلب دفع مقدّم عند تأكيد العرض وقبل الشروع في التنسيق مع الموردين</span><span class="en-text">An upfront deposit is required upon quote confirmation before supplier coordination begins</span></li>
+      <li><span class="ar-text">المبلغ المتبقي يُسدَّد عند التسليم أو وفق جدول الدفعات المتفق عليه</span><span class="en-text">The remaining balance is due upon delivery or per the agreed payment schedule</span></li>
+      <li><span class="ar-text">في حالة الإلغاء من قِبَل العميل بعد تأكيد العرض، قد يُستقطع المقدّم بالكامل أو جزء منه حسب مرحلة المشروع</span><span class="en-text">In case of client cancellation after quote confirmation, the deposit may be partially or fully forfeited depending on project stage</span></li>
+      <li><span class="ar-text">في حالة عدم قدرة همّة على تنفيذ الخدمة، يُعاد المبلغ كاملاً خلال مدة معقولة</span><span class="en-text">If Himma is unable to deliver the service, a full refund will be issued within a reasonable timeframe</span></li>
+    </ul>
+  </div>
+
+  <!-- 6 -->
+  <div class="section-card" id="s6">
+    <div class="sec-header">
+      <div class="sec-num">6</div>
+      <h2><span class="ar-text">مسؤوليات العميل</span><span class="en-text">Client Responsibilities</span></h2>
+      <span class="sec-icon">👤</span>
+    </div>
+    <p class="ar-text">للحصول على أفضل نتيجة، يلتزم العميل بما يلي:</p>
+    <p class="en-text">To ensure the best outcome, the client agrees to:</p>
+    <ul>
+      <li><span class="ar-text">تقديم معلومات دقيقة وكاملة عن المشروع (المساحة، النوع، الهدف، الميزانية)</span><span class="en-text">Provide accurate and complete project information (space, type, goals, budget)</span></li>
+      <li><span class="ar-text">الردّ على استفسارات الفريق في وقت معقول لضمان سير العمل</span><span class="en-text">Respond to team inquiries in a timely manner to keep the project on track</span></li>
+      <li><span class="ar-text">توفير إمكانية الوصول إلى الموقع في المواعيد المتفق عليها للتوريد والتركيب</span><span class="en-text">Provide site access at agreed times for delivery and installation</span></li>
+      <li><span class="ar-text">التأكد من امتثال الموقع للاشتراطات البلدية والبنائية اللازمة</span><span class="en-text">Ensure the site complies with relevant municipal and construction requirements</span></li>
+      <li><span class="ar-text">إبلاغ همّة فوراً عن أي تغييرات في المشروع أو الميزانية أو الجدول الزمني</span><span class="en-text">Immediately notify Himma of any changes to the project, budget, or timeline</span></li>
+    </ul>
+  </div>
+
+  <!-- 7 -->
+  <div class="section-card" id="s7">
+    <div class="sec-header">
+      <div class="sec-num">7</div>
+      <h2><span class="ar-text">حدود المسؤولية</span><span class="en-text">Limitation of Liability</span></h2>
+      <span class="sec-icon">⚖️</span>
+    </div>
+    <p class="ar-text">تسعى همّة دائماً لتقديم أفضل مستوى من الخدمة، غير أن مسؤوليتنا محدودة على النحو التالي:</p>
+    <p class="en-text">Himma always strives to deliver the highest level of service; however, our liability is limited as follows:</p>
+    <ul>
+      <li><span class="ar-text">همّة غير مسؤولة عن التأخير الناتج عن عوامل خارجة عن إرادتها، كتأخر الموردين أو الظروف الجوية أو القرارات الحكومية</span><span class="en-text">Himma is not liable for delays caused by factors beyond its control, such as supplier delays, weather conditions, or government decisions</span></li>
+      <li><span class="ar-text">ضمان المعدات والأجهزة يقع على عاتق المورد وفق شروطه، لا على همّة</span><span class="en-text">Equipment warranties fall under the supplier's terms and are not the responsibility of Himma</span></li>
+      <li><span class="ar-text">همّة غير مسؤولة عن أي أضرار ناتجة عن سوء استخدام المعدات بعد التسليم</span><span class="en-text">Himma is not responsible for any damage resulting from misuse of equipment after delivery</span></li>
+      <li><span class="ar-text">الحد الأقصى لمسؤولية همّة في أي حال لا يتجاوز المبلغ المدفوع فعلياً مقابل الخدمة المتنازع عليها</span><span class="en-text">Himma's maximum liability in any case shall not exceed the amount actually paid for the disputed service</span></li>
+    </ul>
+    <div class="highlight-box">
+      <p>🛡 <span class="ar-text">نلتزم بالتنسيق الكامل بينك وبين المورد لحل أي إشكاليات تنشأ بعد التسليم.</span><span class="en-text">We commit to full coordination between you and the supplier to resolve any issues arising after delivery.</span></p>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="section-card" id="s8">
+    <div class="sec-header">
+      <div class="sec-num">8</div>
+      <h2><span class="ar-text">الخصوصية وحماية البيانات</span><span class="en-text">Privacy & Data Protection</span></h2>
+      <span class="sec-icon">🔒</span>
+    </div>
+    <p class="ar-text">نُولي خصوصية بياناتك أهمية قصوى. عند إرسال طلبك عبر موقع همّة:</p>
+    <p class="en-text">We take your data privacy very seriously. When you submit a request through the Himma website:</p>
+    <ul>
+      <li><span class="ar-text">تُستخدم بياناتك (الاسم، رقم الجوال، تفاصيل المشروع) حصراً لأغراض تقديم الخدمة والتواصل معك</span><span class="en-text">Your data (name, phone number, project details) is used solely for the purpose of delivering the service and communicating with you</span></li>
+      <li><span class="ar-text">لا نبيع بياناتك لأي طرف ثالث ولا نستخدمها لأغراض تسويقية دون موافقتك</span><span class="en-text">We do not sell your data to any third party or use it for marketing purposes without your consent</span></li>
+      <li><span class="ar-text">قد نشارك المعلومات الضرورية مع الموردين المعتمدين لتنفيذ مشروعك فقط</span><span class="en-text">We may share necessary information with approved suppliers solely for the purpose of executing your project</span></li>
+      <li><span class="ar-text">نحتفظ ببياناتك للمدة اللازمة لتقديم الخدمة وفق متطلبات النظام السعودي</span><span class="en-text">We retain your data for the period required to deliver the service, in compliance with Saudi regulations</span></li>
+    </ul>
+  </div>
+
+  <!-- 9 -->
+  <div class="section-card" id="s9">
+    <div class="sec-header">
+      <div class="sec-num">9</div>
+      <h2><span class="ar-text">الملكية الفكرية</span><span class="en-text">Intellectual Property</span></h2>
+      <span class="sec-icon">©️</span>
+    </div>
+    <p class="ar-text">جميع محتويات موقع همّة، بما تشمل التصاميم والنصوص والصور والشعارات والبرمجيات، هي ملك حصري لهمّة أو لأصحابها المرخصين.</p>
+    <p class="en-text">All content on the Himma website — including designs, text, images, logos, and software — is the exclusive property of Himma or its licensed owners.</p>
+    <ul>
+      <li><span class="ar-text">يُمنع نسخ أي محتوى من الموقع أو إعادة استخدامه لأي غرض تجاري دون إذن كتابي مسبق</span><span class="en-text">Copying or reusing any website content for commercial purposes without prior written permission is strictly prohibited</span></li>
+      <li><span class="ar-text">يُسمح بمشاركة محتوى الموقع للاستخدام الشخصي غير التجاري مع الإشارة الواضحة إلى المصدر</span><span class="en-text">Sharing website content for personal, non-commercial use is permitted with clear attribution to the source</span></li>
+      <li><span class="ar-text">العروض والمقترحات المقدَّمة للعملاء سرية ولا يحق مشاركتها مع منافسين أو أطراف ثالثة</span><span class="en-text">Proposals and quotes provided to clients are confidential and may not be shared with competitors or third parties</span></li>
+    </ul>
+  </div>
+
+  <!-- 10 -->
+  <div class="section-card" id="s10">
+    <div class="sec-header">
+      <div class="sec-num">10</div>
+      <h2><span class="ar-text">التعديلات والإنهاء</span><span class="en-text">Modifications & Termination</span></h2>
+      <span class="sec-icon">🔄</span>
+    </div>
+    <p class="ar-text">تحتفظ همّة بالحق في تعديل هذه الشروط في أي وقت دون إشعار مسبق. يُعدّ استمرارك في استخدام الخدمة بعد نشر التعديلات قبولاً ضمنياً للشروط المحدَّثة.</p>
+    <p class="en-text">Himma reserves the right to modify these terms at any time without prior notice. Continued use of the service after changes are published constitutes implicit acceptance of the updated terms.</p>
+    <p class="ar-text">كذلك تحتفظ همّة بالحق في رفض تقديم الخدمة أو إنهاء أي تعاقد في حال ثبوت تقديم معلومات مضللة أو مخالفة أحكام هذه الشروط.</p>
+    <p class="en-text">Himma also reserves the right to refuse service or terminate any agreement if misleading information is provided or these terms are violated.</p>
+    <div class="teal-box">
+      <p>📅 <span class="ar-text">تاريخ آخر تحديث لهذه الشروط: أبريل ٢٠٢٦</span><span class="en-text">Date of last update to these terms: April 2026</span></p>
+    </div>
+  </div>
+
+  <!-- 11 -->
+  <div class="section-card" id="s11">
+    <div class="sec-header">
+      <div class="sec-num">11</div>
+      <h2><span class="ar-text">القانون المطبّق وحل النزاعات</span><span class="en-text">Governing Law & Dispute Resolution</span></h2>
+      <span class="sec-icon">⚖️</span>
+    </div>
+    <p class="ar-text">تخضع هذه الشروط وتُفسَّر وفقاً لأنظمة المملكة العربية السعودية وتعليماتها المعمول بها.</p>
+    <p class="en-text">These terms are governed by and interpreted in accordance with the laws and regulations of the Kingdom of Saudi Arabia.</p>
+    <p class="ar-text">في حال نشوء أي نزاع، يُسعى أولاً لتسويته بالطرق الودية خلال مدة لا تتجاوز ثلاثين (٣٠) يوماً. وفي حال تعذّر ذلك، يُحال النزاع إلى الجهات القضائية المختصة في المنطقة الشرقية، المملكة العربية السعودية.</p>
+    <p class="en-text">In the event of any dispute, the parties shall first seek an amicable resolution within thirty (30) days. If unsuccessful, the dispute shall be referred to the competent courts in the Eastern Province, Kingdom of Saudi Arabia.</p>
+  </div>
+
+  <!-- 12 -->
+  <div class="section-card" id="s12">
+    <div class="sec-header">
+      <div class="sec-num">12</div>
+      <h2><span class="ar-text">التواصل معنا</span><span class="en-text">Contact Us</span></h2>
+      <span class="sec-icon">💬</span>
+    </div>
+    <p class="ar-text">لأي استفسار بخصوص هذه الشروط والأحكام، يُرجى التواصل معنا:</p>
+    <p class="en-text">For any inquiries regarding these Terms & Conditions, please contact us:</p>
+    <ul>
+      <li><span class="ar-text">عبر النموذج المتاح في صفحة "تجهيز الجيمات" على الموقع</span><span class="en-text">Through the form available on the "Gym Setup" page of the website</span></li>
+      <li><span class="ar-text">سيتولى فريق همّة الردّ على استفساراتك خلال ٢٤ ساعة من أيام العمل</span><span class="en-text">The Himma team will respond to your inquiries within 24 business hours</span></li>
+    </ul>
+    <div class="highlight-box">
+      <p>💪 <span class="ar-text">همّة — نجهّز جيمك من الألف للياء. أنت بس تختار وتستلم.</span><span class="en-text">Himma — We set up your gym from A to Z. You just choose and receive.</span></p>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">همّة</div>
+  <p>© 2026 Himma — همّة. <span class="ar-text">جميع الحقوق محفوظة.</span><span class="en-text">All rights reserved.</span></p>
+  <p style="margin-top: 8px;">
+    <a href="#"><span class="ar-text">الرئيسية</span><span class="en-text">Home</span></a> ·
+    <a href="#"><span class="ar-text">سياسة الخصوصية</span><span class="en-text">Privacy Policy</span></a> ·
+    <a href="#"><span class="ar-text">تجهيز الجيمات</span><span class="en-text">Gym Setup</span></a>
+  </p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    const body = document.getElementById('body-root');
+    const html = document.getElementById('html-root');
+    const btnAr = document.getElementById('btn-ar');
+    const btnEn = document.getElementById('btn-en');
+
+    if (lang === 'en') {
+      body.classList.add('en');
+      html.setAttribute('lang', 'en');
+      html.setAttribute('dir', 'ltr');
+      body.style.direction = 'ltr';
+      btnEn.classList.add('active');
+      btnAr.classList.remove('active');
+    } else {
+      body.classList.remove('en');
+      html.setAttribute('lang', 'ar');
+      html.setAttribute('dir', 'rtl');
+      body.style.direction = 'rtl';
+      btnAr.classList.add('active');
+      btnEn.classList.remove('active');
+    }
+  }
+</script>
+
+</body>
+</html>
